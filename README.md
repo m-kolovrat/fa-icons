@@ -14,7 +14,7 @@ Set up like [`@untitledui/icons`](https://github.com/untitleduico/icons): SVGs f
 Until the package is published to a registry, install it from a git tag:
 
 ```bash
-npm install github:m-kolovrat/fa-icons#v0.2.0
+npm install github:m-kolovrat/fa-icons#v0.3.0
 ```
 
 npm builds `dist/` on install (the `prepare` script). React 18 or newer is a peer dependency.
