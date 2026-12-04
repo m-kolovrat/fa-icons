@@ -113,6 +113,10 @@ npm version minor   # 0.1.0 → 0.2.0: new or changed assets. Use major when an 
 git push --follow-tags
 ```
 
+Pushing the tag creates a GitHub Release for it (`.github/workflows/release.yml`). Its notes list the PRs merged
+since the previous tag, grouped by label: `enhancement` (new and changed assets), `accessibility`, `bug` and
+`documentation` (`.github/release.yml`). Label a PR before merging it to put it in the right group.
+
 Apps update by changing the tag in their `package.json`.
 
 ## Scripts

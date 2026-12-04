@@ -1,0 +1,13 @@
+# Groups the generated release notes by PR label. PRs with none of these labels go under "Other changes".
+changelog:
+  categories:
+    - title: New and changed assets
+      labels: [enhancement]
+    - title: Accessibility
+      labels: [accessibility]
+    - title: Fixes
+      labels: [bug]
+    - title: Documentation
+      labels: [documentation]
+    - title: Other changes
+      labels: ["*"]
